@@ -12,7 +12,7 @@ Use `python tools/validar_entrega.py --atribuicao SUA_MATRICULA` para obter seus
 - **Semente:** 20260615
 - **Data e hora de início:** 2026-12-12T18:37
 - **Requisitos atribuídos:** REQ-PED-001 e REQ-CUP-001
-- **Módulo atribuído:** <<PREENCHER: um de checkout, cupons, carrinho, estoque, pagamento>>
+- **Módulo atribuído:** cupons
 - **Ferramenta de IA:** <<PREENCHER: nome, ex. ChatGPT, Claude, Gemini, Copilot>>
 - **Versão da ferramenta de IA:** <<PREENCHER: modelo/versão exibido na ferramenta>>
 - **Data de uso da IA:** <<PREENCHER: AAAA-MM-DD>>
