@@ -13,9 +13,9 @@ Use `python tools/validar_entrega.py --atribuicao SUA_MATRICULA` para obter seus
 - **Data e hora de início:** 2026-12-12T18:37
 - **Requisitos atribuídos:** REQ-PED-001 e REQ-CUP-001
 - **Módulo atribuído:** cupons
-- **Ferramenta de IA:** <<PREENCHER: nome, ex. ChatGPT, Claude, Gemini, Copilot>>
-- **Versão da ferramenta de IA:** <<PREENCHER: modelo/versão exibido na ferramenta>>
-- **Data de uso da IA:** <<PREENCHER: AAAA-MM-DD>>
+- **Ferramenta de IA:** Claude
+- **Versão da ferramenta de IA:** Claude Sonnet 5.5
+- **Data de uso da IA:** 2026-12-13
 
 ## Linha do tempo (preencha ao terminar cada etapa)
 

@@ -1,4 +1,43 @@
 {
   "schema_version": "1.0",
-  "cases": []
+  "cases": [
+    {
+      "identifier": "CT-CUP-001-CUPOM-VIGENTE",
+      "requirement_id": "REQ-CUP-001",
+      "description": "Cupom PUC20, vigente no instante de referência, aplicado a um item de 10000 centavos deve ser aceito com o desconto percentual.",
+      "scenario_type": "relevant_risk",
+      "operation": "apply_coupon",
+      "inputs": {
+        "coupon_code": "PUC20",
+        "items": [{"unit_price_cents": 10000, "quantity": 1}]
+      },
+      "expected": {
+        "accepted": true,
+        "subtotal_cents": 10000,
+        "discount_cents": 2000,
+        "total_cents": 8000
+      }
+    },
+    {
+      "identifier": "CT-PED-001-CHECKOUT-TOTAIS",
+      "requirement_id": "REQ-PED-001",
+      "description": "Checkout de 2 unidades a 10000 centavos, com estoque 5, confirma um pedido com totais coerentes com o carrinho e debita o estoque.",
+      "scenario_type": "regression",
+      "operation": "checkout",
+      "inputs": {
+        "unit_price_cents": 10000,
+        "quantity": 2,
+        "stock": 5
+      },
+      "expected": {
+        "accepted": true,
+        "status": "confirmed",
+        "subtotal_cents": 20000,
+        "discount_cents": 0,
+        "total_cents": 20000,
+        "order_count": 1,
+        "stock_after": 3
+      }
+    }
+  ]
 }

@@ -1,1 +1,12 @@
-<<COLE AQUI o prompt COMPLETO enviado à IA, sem editar, incluindo o pacote de contexto e qualquer pedido adicional. Se fez mais de uma tentativa, cole todas, em ordem.>>
+Voce e uma IA auxiliando revisao de testes, nao definindo o oraculo final.
+Crie exatamente dois casos JSON no schema 1.0: um relevante ao risco e outro de fronteira, excecao ou regressao.
+Candidato: CAND-C - Candidato C
+Cenario selecionado: cenario-beta.
+Regras: quantidades inteiras positivas; dinheiro em centavos; cupom valido no intervalo inclusivo; estoque nao pode ser excedido; pagamento recusado nao consome estoque; chave repetida cria um unico pedido.
+Operacoes permitidas: calculate_cart, apply_coupon, check_stock, checkout, payment, repeat_checkout.
+Campos por caso: identifier, requirement_id, description, scenario_type, operation, inputs, expected.
+Use apenas dados ficticios, por exemplo SKU-CAFE (10000 centavos, estoque 5), PUC20 e EXPIRADO10.
+Responda somente com: {"schema_version":"1.0","cases":[...]}.
+O humano revisara requisito e resultados esperados antes da execucao.
+
+Gere exatamente dois casos: o primeiro para o requisito REQ-CUP-001 e o segundo para REQ-PED-001. O primeiro deve ser de risco relevante ou fronteira, e o segundo de exceção ou regressão. Fora do JSON, explique as hipóteses que eu devo revisar.

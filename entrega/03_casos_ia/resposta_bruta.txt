@@ -1,1 +1,16 @@
-<<COLE AQUI a resposta BRUTA da IA, sem editar (incluindo texto fora do JSON).>>
+```json
+{"schema_version":"1.0","cases":[{"identifier":"CT-CUP-001-FRONTEIRA-ULTIMO-DIA","requirement_id":"REQ-CUP-001","description":"Cupom PUC20 aplicado exatamente no último dia do intervalo de validade (limite inclusivo) deve ser aceito e gerar desconto.","scenario_type":"fronteira","operation":"apply_coupon","inputs":{"scenario":"cenario-beta","coupon_code":"PUC20","coupon_valid_from":"2026-12-01","coupon_valid_until":"2026-12-31","application_date":"2026-12-31","cart":[{"sku":"SKU-CAFE","unit_price_cents":10000,"quantity":1}]},"expected":{"coupon_accepted":true,"subtotal_cents":10000,"discount_cents":2000,"total_cents":8000,"error":null}},{"identifier":"CT-PED-001-REGRESSAO-CHAVE-REPETIDA","requirement_id":"REQ-PED-001","description":"Checkout repetido com a mesma chave de idempotência deve criar um único pedido e consumir o estoque uma só vez.","scenario_type":"regressao","operation":"repeat_checkout","inputs":{"scenario":"cenario-beta","idempotency_key":"CHAVE-0001","initial_stock":{"SKU-CAFE":5},"cart":[{"sku":"SKU-CAFE","unit_price_cents":10000,"quantity":2}],"payment_result":"approved","repetitions":2},"expected":{"orders_created":1,"first_response":{"status":"created","total_cents":20000},"second_response":{"status":"existing_order_returned","same_order_id_as_first":true},"stock_after":{"SKU-CAFE":3},"error":null}}]}
+```
+
+**Hipóteses que você deve revisar**
+
+1. **Vigência do PUC20 (caso 1):** o enunciado não informa o intervalo de validade nem o percentual. Assumi 20% (pelo nome) e validade de 2026-12-01 a 2026-12-31, testando o último dia. Se a vigência real do cenario-beta for outra, ajuste as datas e `application_date`.
+2. **Regra de desconto:** assumi desconto percentual sobre o subtotal, sem arredondamento (20% de 10000 = 2000 centavos). Confirme se o requisito prevê percentual, valor fixo ou regra de arredondamento.
+3. **Formato do campo `scenario_type`:** usei `fronteira` e `regressao` em português, sem acento. Se o schema 1.0 exigir outro vocabulário (por exemplo `boundary`, `exception`), troque os valores.
+4. **Nomes dos campos em `inputs` e `expected`:** o schema só define os campos de nível superior, então nomes como `coupon_accepted`, `orders_created` e `stock_after` são sugestões minhas. Adapte-os ao que o executor espera.
+5. **Comportamento da segunda chamada (caso 2):** assumi que a repetição devolve o pedido já existente, com `status: existing_order_returned`, e não um erro. O requisito só diz que a chave repetida cria um único pedido, então o retorno exato da segunda chamada é decisão sua.
+6. **Pagamento aprovado no caso 2:** usei pagamento aprovado para isolar a idempotência. A regra de pagamento recusado não consumir estoque fica de fora e pode virar um terceiro caso.
+7. **Estoque e total:** com estoque inicial 5 e quantidade 2, o estoque final esperado é 3 (consumo único), e o total é 2 × 10000 = 20000 centavos. Se a repetição consumisse estoque de novo, o resultado seria 1, e é isso que o caso detecta.
+8. **Escolha das categorias:** o primeiro caso é de fronteira (inclusividade do intervalo) e o segundo de regressão (um defeito típico de idempotência). Se preferir exceção no segundo, uma alternativa é repetir a chave com carrinho diferente.
+
+Como não tenho o oráculo final, os resultados esperados são hipóteses derivadas das regras que você passou, para você validar antes da execução.
