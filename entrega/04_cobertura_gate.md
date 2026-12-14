@@ -43,7 +43,7 @@ Cobertura mede quais linhas foram executadas, não se o resultado foi verificado
 
 ## Evidência ausente (etapa 6)
 
-- Avaliação do Gate após o reset (GATE-..., do arquivo `evidencias_pos_reset.json`): <<PREENCHER>>
-- Regras com evidência ausente e o que faltava: <<PREENCHER>>
-- Diferença entre "ausente" e "não aplicável" e por que ausente nunca equivale a aprovado: <<PREENCHER>>
-- Ação que supriu a evidência e novo estado: <<PREENCHER>>
+- Avaliação do Gate após o reset (GATE-..., do arquivo `evidencias_pos_reset.json`): `GATE-1d11c16a0ea047178262bcf9abe6a2be`, do CAND-A logo após o reset e sem nenhuma execução, com estado **EVIDENCIAS_INSUFICIENTES**.
+- Regras com evidência ausente e o que faltava: quatro regras ficaram ausentes. Em testes obrigatórios, cobertura e integridade, faltava uma execução completa compatível com o candidato, o cenário e a revisão dos casos. Em correções declaradas, faltava comparar o mesmo caso entre cenários (BUG-001 a BUG-005): falhando no cenário com os defeitos e passando no corrigido. Defeitos críticos e risco passaram, porque não dependem de execução. O Assistente, perguntado "Quais evidências faltam?", listou as mesmas quatro regras.
+- Diferença entre "ausente" e "não aplicável" e por que ausente nunca equivale a aprovado: não aplicável significa que a regra não vale para o candidato, como as correções declaradas quando ele não declara nenhuma (caso do CAND-B). Ausente significa que a regra vale, mas falta dado para avaliá-la. A falta de evidência não prova que o critério foi atendido, e tratá-la como aprovada, 0% ou 100% inventaria um resultado. Por isso o estado foi EVIDENCIAS_INSUFICIENTES e não liberei a release simulada.
+- Ação que supriu a evidência e novo estado: executei a suíte obrigatória completa no CAND-A (`RUN-a602ac33794c465b988cb49ccdcf1f24`, 137/153, 85,02%), o que supriu testes, cobertura e integridade; o `GATE-25e7e3ab00434b208563a5dd316bf57d` ainda ficou EVIDENCIAS_INSUFICIENTES, só com correções ausentes. Executei então a suíte completa no CAND-B, cenário com defeitos (`RUN-026b38dbfd134bb79dab53490d402281`, 130/153, 79,71%), que forneceu o lado "falha" da comparação. A nova avaliação do CAND-A, `GATE-35e72ed1cce64f5b8b8d0a4f56f72345`, deu **APROVADO**, com as seis regras aprovadas.
