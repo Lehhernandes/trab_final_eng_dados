@@ -26,5 +26,5 @@ Use `python tools/validar_entrega.py --atribuicao SUA_MATRICULA` para obter seus
 | 3. Modelo de risco | 16:41 | c564c65 |
 | 4. Casos com IA | 20:49 | 4734798 |
 | 5. Cobertura e Quality Gate | 21:07 | b67aae5 |
-| 6. Evidência ausente | <<PREENCHER>> | <<PREENCHER>> |
+| 6. Evidência ausente | 21:36 | edd7538 |
 | 7. Decisão, IA e ética, entrega | <<PREENCHER>> | <<PREENCHER>> |
