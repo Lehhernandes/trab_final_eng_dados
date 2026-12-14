@@ -1,7 +1,7 @@
 {
   "evidence": {
     "format_version": "1.0",
-    "generated_at": "2026-12-13T16:16:09-03:00",
+    "generated_at": "2026-12-13T21:00:55-03:00",
     "environment": {
       "os": "Windows",
       "os_release": "11",
@@ -125,9 +125,78 @@
                 "outcome": "passed"
               }
             ]
+          },
+          {
+            "run_id": "RUN-87ca1d55f58e42768b5c173b801b2ae3",
+            "created_at": "2026-12-13T17:31:39-03:00",
+            "status": "completed",
+            "scope_kind": "selection",
+            "case_count": 2,
+            "outcomes": {
+              "passed": 2,
+              "failed": 0,
+              "not_run": 0
+            },
+            "coverage_percent": 69.56521739130434,
+            "coverage_lines": 116,
+            "coverage_considered": 153,
+            "coverage_scope": "loja.domain, loja.services",
+            "case_results": [
+              {
+                "identifier": "CT-CUP-001-CUPOM-VIGENTE",
+                "revision": 2,
+                "outcome": "passed"
+              },
+              {
+                "identifier": "CT-PED-001-CHECKOUT-TOTAIS",
+                "revision": 2,
+                "outcome": "passed"
+              }
+            ]
           }
         ],
-        "gate_evaluations": []
+        "gate_evaluations": [
+          {
+            "evaluation_id": "GATE-850686d23469477093d07261976e2b71",
+            "created_at": "2026-12-13T20:59:37-03:00",
+            "status": "APROVADO",
+            "config_version": 1,
+            "coverage_threshold": 80.0,
+            "risk_threshold": 0.8,
+            "rules": [
+              {
+                "rule": "Defeitos criticos",
+                "status": "pass",
+                "detail": "Nenhum defeito critico aberto."
+              },
+              {
+                "rule": "Testes obrigatorios",
+                "status": "pass",
+                "detail": "10 de 10 obrigatorios aprovados."
+              },
+              {
+                "rule": "Cobertura",
+                "status": "pass",
+                "detail": "85.02% >= 80.00% (137/153 linhas)."
+              },
+              {
+                "rule": "Correcoes declaradas",
+                "status": "pass",
+                "detail": "5 correcoes reproduzidas e verificadas com o mesmo caso."
+              },
+              {
+                "rule": "Risco predito",
+                "status": "pass",
+                "detail": "cupons=0.091647; carrinho=0.091647 (< 0.80)."
+              },
+              {
+                "rule": "Integridade das evidencias",
+                "status": "pass",
+                "detail": "Candidato, cenario, revisoes, execucao e modelo compativeis."
+              }
+            ]
+          }
+        ]
       },
       "CAND-B": {
         "scenario_code": "cenario-alfa",
@@ -216,9 +285,78 @@
                 "outcome": "failed"
               }
             ]
+          },
+          {
+            "run_id": "RUN-6eefc4d8f6c5454b8a1b076ba5b383dd",
+            "created_at": "2026-12-13T17:26:05-03:00",
+            "status": "completed",
+            "scope_kind": "selection",
+            "case_count": 2,
+            "outcomes": {
+              "passed": 1,
+              "failed": 1,
+              "not_run": 0
+            },
+            "coverage_percent": 68.1159420289855,
+            "coverage_lines": 114,
+            "coverage_considered": 153,
+            "coverage_scope": "loja.domain, loja.services",
+            "case_results": [
+              {
+                "identifier": "CT-CUP-001-CUPOM-VIGENTE",
+                "revision": 2,
+                "outcome": "failed"
+              },
+              {
+                "identifier": "CT-PED-001-CHECKOUT-TOTAIS",
+                "revision": 2,
+                "outcome": "passed"
+              }
+            ]
           }
         ],
-        "gate_evaluations": []
+        "gate_evaluations": [
+          {
+            "evaluation_id": "GATE-1adf36b875f64e1889c430cceffec434",
+            "created_at": "2026-12-13T20:58:45-03:00",
+            "status": "BLOQUEADO",
+            "config_version": 1,
+            "coverage_threshold": 80.0,
+            "risk_threshold": 0.8,
+            "rules": [
+              {
+                "rule": "Defeitos criticos",
+                "status": "fail",
+                "detail": "Abertos: BUG-003"
+              },
+              {
+                "rule": "Testes obrigatorios",
+                "status": "fail",
+                "detail": "Reprovados ou nao executados: T-CUP-EXPIRADO, T-CUP-PERCENTUAL, T-EST-LIMITE, T-PED-IDEMPOTENCIA, T-PED-RECALCULO."
+              },
+              {
+                "rule": "Cobertura",
+                "status": "fail",
+                "detail": "79.71% < 80.00% (130/153 linhas)."
+              },
+              {
+                "rule": "Correcoes declaradas",
+                "status": "na",
+                "detail": "Nao aplicavel: o candidato nao declara correcoes."
+              },
+              {
+                "rule": "Risco predito",
+                "status": "fail",
+                "detail": "cupons=0.978231; carrinho=0.978231; estoque=0.978231; checkout=0.978231 (limiar 0.80)."
+              },
+              {
+                "rule": "Integridade das evidencias",
+                "status": "pass",
+                "detail": "Candidato, cenario, revisoes, execucao e modelo compativeis."
+              }
+            ]
+          }
+        ]
       },
       "CAND-C": {
         "scenario_code": "cenario-beta",
@@ -307,10 +445,100 @@
             ]
           }
         ],
-        "gate_evaluations": []
+        "gate_evaluations": [
+          {
+            "evaluation_id": "GATE-f87df105866240d2854c8c908d9919a3",
+            "created_at": "2026-12-13T20:56:46-03:00",
+            "status": "BLOQUEADO",
+            "config_version": 1,
+            "coverage_threshold": 80.0,
+            "risk_threshold": 0.8,
+            "rules": [
+              {
+                "rule": "Defeitos criticos",
+                "status": "pass",
+                "detail": "Nenhum defeito critico aberto."
+              },
+              {
+                "rule": "Testes obrigatorios",
+                "status": "pass",
+                "detail": "10 de 10 obrigatorios aprovados."
+              },
+              {
+                "rule": "Cobertura",
+                "status": "pass",
+                "detail": "85.02% >= 80.00% (137/153 linhas)."
+              },
+              {
+                "rule": "Correcoes declaradas",
+                "status": "pass",
+                "detail": "5 correcoes reproduzidas e verificadas com o mesmo caso."
+              },
+              {
+                "rule": "Risco predito",
+                "status": "fail",
+                "detail": "checkout=0.999724 (limiar 0.80)."
+              },
+              {
+                "rule": "Integridade das evidencias",
+                "status": "pass",
+                "detail": "Candidato, cenario, revisoes, execucao e modelo compativeis."
+              }
+            ]
+          }
+        ]
       }
     },
     "student_cases": [
+      {
+        "identifier": "CT-CUP-001-CUPOM-VIGENTE",
+        "revision": 2,
+        "reviewed": true,
+        "requirement_id": "REQ-CUP-001",
+        "description": "Cupom PUC20, vigente no instante de referência, aplicado a um item de 10000 centavos deve ser aceito com o desconto percentual.",
+        "scenario_type": "relevant_risk",
+        "operation": "apply_coupon",
+        "inputs": {
+          "coupon_code": "PUC20",
+          "items": [
+            {
+              "unit_price_cents": 10000,
+              "quantity": 1
+            }
+          ]
+        },
+        "expected": {
+          "accepted": true,
+          "subtotal_cents": 10000,
+          "discount_cents": 2000,
+          "total_cents": 8000
+        },
+        "review_notes": "Esperado derivado do REQ-CUP-002 e dos dados do PUC20 (20%, mínimo 0, teto 5000), sem executar antes. Subtotal 10000 x 1 = 10000; desconto 10000 x 20 / 100 = 2000 (abaixo do teto, mínimo atendido); total 10000 - 2000 = 8000. Valores conferidos, nenhuma alteração no esperado."
+      },
+      {
+        "identifier": "CT-PED-001-CHECKOUT-TOTAIS",
+        "revision": 2,
+        "reviewed": true,
+        "requirement_id": "REQ-PED-001",
+        "description": "Checkout de 2 unidades a 10000 centavos, com estoque 5, confirma um pedido com totais coerentes com o carrinho e debita o estoque.",
+        "scenario_type": "regression",
+        "operation": "checkout",
+        "inputs": {
+          "unit_price_cents": 10000,
+          "quantity": 2,
+          "stock": 5
+        },
+        "expected": {
+          "accepted": true,
+          "status": "confirmed",
+          "subtotal_cents": 20000,
+          "discount_cents": 0,
+          "total_cents": 20000,
+          "order_count": 1,
+          "stock_after": 3
+        },
+        "review_notes": "Esperado derivado dos requisitos, sem executar antes. Subtotal 10000 x 2 = 20000, sem cupom (desconto 0) e total 20000, coerentes com o carrinho (REQ-PED-001). order_count 1 e stock_after 5 - 2 = 3 (REQ-EST-001). status confirmed assume pagamento aprovado (REQ-PAG-001), que não foi declarado nas entradas. payment_result não incluído por não ser derivável do REQ-PED-001. Valores conferidos, nenhuma alteração no esperado."
+      },
       {
         "identifier": "T-CUP-ACEITE",
         "revision": 1,
@@ -335,5 +563,5 @@
       }
     ]
   },
-  "sha256": "4c3f126ae5838628a72dcd92368797452a4585e8040f851d9ecdd6968254ef65"
+  "sha256": "e4574f613d8a4e0ce4d4543bf0b1a193caad13a5d246ce724e926c33a6f208a9"
 }
