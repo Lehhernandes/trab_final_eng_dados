@@ -1,3 +1,16 @@
+771df4e|2026-12-14T15:57:34-03:00|Lehhernandes|Etapa 7.1: IA e etica
+9a3accc|2026-12-13T21:58:03-03:00|Lehhernandes|Etapa 7: decisão de release e atualização do hash
+13d7ab3|2026-12-13T21:56:28-03:00|Lehhernandes|Etapa 7: decisão de release
+658e0dd|2026-12-13T21:37:37-03:00|Lehhernandes|Etapa 6: evidência ausentee atualização do hash
+edd7538|2026-12-13T21:36:38-03:00|Lehhernandes|Etapa 6: evidência ausente
+d671b07|2026-12-13T21:08:45-03:00|Lehhernandes|Etapa 5: Cobertura gate e atualização do hash
+b67aae5|2026-12-13T21:08:15-03:00|Lehhernandes|Etapa 5: Cobertura gate
+dc5a1c2|2026-12-13T20:51:03-03:00|Lehhernandes|Etapa 4: casos com IA e atualização do hash
+4734798|2026-12-13T20:48:42-03:00|Lehhernandes|Etapa 4: casos com IA
+f6761b8|2026-12-13T16:43:00-03:00|Lehhernandes|Etapa 3: Modelo e risco e atualização com hash do commit
+c564c65|2026-12-13T16:41:54-03:00|Lehhernandes|Etapa 3: Modelo e risco
+ad18afe|2026-12-13T16:21:47-03:00|Lehhernandes|Etapa 2: Dados e indicadores e atualização com hash do commit
+22363a0|2026-12-13T16:18:47-03:00|Lehhernandes|Etapa 2: Dados e indicadores
 9993522|2026-12-13T16:00:06-03:00|Lehhernandes|Etapa 1: instalação e verificação concluídas e criação da pasta entrega.
 710428f|2026-12-12T19:27:18-03:00|Lehhernandes|Atualiza modulo atribuído
 bcd9941|2026-12-12T19:23:43-03:00|Lehhernandes|Atualiza linha do tempo
